@@ -222,3 +222,100 @@ footer {
   }
 }
 
+/* === 🔹 Секція замовлення === */
+.order-section {
+  max-width: 800px;
+  margin: 5rem auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.order-section h2 {
+  color: #151413;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.order-section p {
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+/* === 🔹 Форма === */
+.order-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem 2rem;
+  text-align: left;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group.full-width {
+  grid-column: span 2;
+}
+
+/* === 🔹 Поля === */
+label {
+  font-weight: 500;
+  color: #151413;
+  margin-bottom: 0.5rem;
+}
+
+input,
+select,
+textarea {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  font-family: "Montserrat", sans-serif;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #ffcc33;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(255, 204, 51, 0.3);
+}
+
+/* === 🔹 Кнопка === */
+.order-form button {
+  grid-column: span 2;
+  padding: 1rem 2rem;
+  background-color: #151413;
+  color: #fff;
+  border: none;
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.order-form button:hover {
+  background-color: #ffcc33;
+  color: #151413;
+  transform: translateY(-2px);
+}
+
+/* === 🔹 Адаптивність === */
+@media (max-width: 600px) {
+  .order-form {
+    grid-template-columns: 1fr;
+  }
+
+  .order-form button {
+    grid-column: span 1;
+  }
+}
+
+
